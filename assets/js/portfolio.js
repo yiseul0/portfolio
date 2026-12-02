@@ -138,8 +138,8 @@ const portfolio =
                         images: [
                             {
                                 title: '사구플라워 AI 자동 주문',
-                                description: 'AI 주문 시작 및 주문 정보 분석 화면',
-                                image: './assets/images/portfolio/eco/01.png',
+                                description: 'Claude API로 주문 이미지와 문구를 분석하고, 추출한 주문 정보를 구조화된 데이터로 반환',
+                                image: './assets/images/portfolio/eco/01.png?ver=261202-2',
                             },
                         ],
                     },
